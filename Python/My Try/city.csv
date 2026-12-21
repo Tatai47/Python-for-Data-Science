@@ -1,0 +1,21 @@
+student_id,student_name,gender,cgpa,python_score,sql_score,internship_months,preferred_role,city,registration_date
+101,Ananya Sen,Female,8.2,78,72,3,Data Analyst,Kolkata,2026-07-01
+102,Rahul Das,Male,7.6,82,68,2,Business Analyst,Kolkata,2026-07-02
+103,Sneha Roy,Female,8.7,91,85,6,Data Scientist,Howrah,2026-07-03
+104,Arjun Gupta,Male,7.2,65,75,1,Business Analyst,Kolkata,2026-07-04
+105,Riya Dutta,Female,8.4,88,81,4,BI Analyst,Durgapur,2026-07-05
+106,Amit Ghosh,Male,6.9,72,66,0,Data Analyst,Kolkata,2026-07-06
+107,Soham Paul,Male,8.1,85,79,3,Data Engineer,Siliguri,2026-07-07
+108,Priya Sharma,Female,9.1,94,88,6,Data Scientist,Kolkata,2026-07-08
+109,Ishita Bose,Female,7.85,76,80,2,Business Analyst,Kolkata,2026-07-09
+110,Debjit Saha,Male,8.0,84,82,4,Data Analyst,Bardhaman,2026-07-10
+111,Moumita Pal,Female,7.45,69,73,1,Marketing Analyst,Kolkata,2026-07-11
+112,Kunal Mehta,Male,8.55,89,86,5,Data Scientist,Asansol,2026-07-12
+113,Sanjana Nandi,Female,8.05,81,77,3,BI Analyst,Kolkata,2026-07-13
+114,Rohit Agarwal,Male,7.35,74,70,2,Business Analyst,Howrah,2026-07-14
+115,Ayesha Khan,Female,8.9,92,90,7,Data Scientist,Kolkata,2026-07-15
+116,Subhajit Dey,Male,7.75,80,76,2,Operations Analyst,Kolkata,2026-07-16
+117,Nandini Chatterjee,Female,8.3,86,84,4,Data Analyst,Kolkata,2026-07-17
+118,Aditya Jain,Male,7.1,67,71,1,Business Analyst,Durgapur,2026-07-18
+119,Tania Mukherjee,Female,8.65,90,83,5,BI Analyst,Kolkata,2026-07-19
+120,Ritesh Singh,Male,7.95,83,78,3,Data Engineer,Howrah,2026-07-20
