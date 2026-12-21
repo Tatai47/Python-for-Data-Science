@@ -26,3 +26,17 @@
 |:---|:---:|---:|
 | A | B | C |
 | 10 | 20 | 30 |
+
+### Coding python sytax showing
+```python 
+import numy as np
+
+data = np.array([1, 2, 3, 4, 5])
+# Calculate the mean and standard deviation
+mean = np.mean(data)
+std_dev = np.std(data)
+# Normalize the data
+normalized_data = (data - mean) / std_dev
+print("Normalized data:", normalized_data)
+```
+
